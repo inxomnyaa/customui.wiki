@@ -14,13 +14,11 @@ SimpleForm:
 
 [[https://github.com/thebigsmileXD/customui/blob/master/wiki/img/example3.png|alt=A lobby switcher + states >> SimpleForm]]
 
-[[https://github.com/thebigsmileXD/customui/blob/master/wiki/img/example4.png|alt=Shop with items >> SimpleForm]]
-
 CustomForm:
 
-[[https://github.com/thebigsmileXD/customui/blob/master/wiki/img/example5.png|alt=A test form >> CustomForm]]
+[[https://github.com/thebigsmileXD/customui/blob/master/wiki/img/example4.png|alt=A test form >> CustomForm]]
 
-[[https://github.com/thebigsmileXD/customui/blob/master/wiki/img/example6.png|alt=A friend selector >> CustomForm]]
+[[https://github.com/thebigsmileXD/customui/blob/master/wiki/img/example5.png|alt=A friend selector >> CustomForm]]
 
 (images taken from Telegram Plugin group)
 
