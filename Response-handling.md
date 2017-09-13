@@ -26,6 +26,8 @@ In your EventListener, add this function, and remember to import the imports..
 	 * @param UIDataReceiveEvent $event
 	 */
 	public function onUIDataReceiveEvent(UIDataReceiveEvent $event){
+		/* This makes sure that only events for this plugin are handled */
+		if($event->getPlugin() !== $this->owner) return;
 		switch ($id = $event->getID()){
 			case Loader::$uis['simpletest']: {
 				$event->getPlayer()->sendMessage(UIAPI::handle($this->owner, $id, $event->getData(), $event->getPlayer()));
