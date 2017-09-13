@@ -41,14 +41,11 @@ In your EventListener, add this function, and remember to import the imports..
 ***Okay Harry, here you have literature to execute commands*** (*these kids nowadays.. -.-*)
 ```php
 <?php
+
 namespace xenialdan\HarryPotter;
 
 use pocketmine\event\Listener;
-use pocketmine\event\player\PlayerPreLoginEvent;
 use pocketmine\event\server\DataPacketReceiveEvent;
-use pocketmine\item\Item;
-use pocketmine\math\Vector3;
-use pocketmine\network\mcpe\protocol\BlockPickRequestPacket;
 use pocketmine\Player;
 use pocketmine\plugin\Plugin;
 use pocketmine\Server;
