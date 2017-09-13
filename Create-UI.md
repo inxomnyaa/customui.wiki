@@ -17,6 +17,7 @@ use xenialdan\customui\network\ModalFormResponsePacket;
 use xenialdan\customui\network\ServerSettingsRequestPacket;
 use xenialdan\customui\network\ServerSettingsResponsePacket;
 ```
+***Remember: you need to import the type of UI you use and elements too!***
 
 Then add this in the ***end*** of `onEnable()`:
 ```php
@@ -42,6 +43,8 @@ This example will only explain a button only UI, also known as SimpleForm.
 
 First, you need a way to save the IDs of the UIs.
 To make it simple, we will just use a `public static` variable called `$uis`.
+***Remember: you need to import the type of UI you use and elements too!
+In this example you would need to import SimpleForm and Button!***
 This should be in the beginning of the file before every all functions, after `class <name>`:
 ```php
 /** @var int[] **/
