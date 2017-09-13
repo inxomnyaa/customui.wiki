@@ -38,7 +38,7 @@ In your EventListener, add this function, and remember to import the imports..
 ```
 
 ## I WANT IT SIMPLE, DUMBLEDORE!
-***Okay Harry, here you have literature to execute commands*** __these kids nowadays.. -.-__
+***Okay Harry, here you have literature to execute commands*** (*these kids nowadays.. -.-*)
 ```php
 <?php
 namespace xenialdan\HarryPotter;
