@@ -22,6 +22,6 @@ CustomForm:
 
 (images taken from Telegram Plugin group)
 
-## How do i create them
+## How do I create them?
 
 Go to the "Create UI" site
